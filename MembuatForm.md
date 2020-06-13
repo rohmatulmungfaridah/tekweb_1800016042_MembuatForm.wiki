@@ -29,11 +29,10 @@ Langkah langkah nya adalah:
         ![f2](https://user-images.githubusercontent.com/62323333/84568124-86be8d00-ada7-11ea-87bd-c5529af07a9e.jpg)
 
 9.	Kemudian setelah selesai membuat form di push di github. Langkah untuk upload/ push yaitu :
+       ![10](https://user-images.githubusercontent.com/62323333/84565445-6b498700-ad93-11ea-8f4b-d44ca2bd4b61.jpg)
 
               • Git init
               • Git add .
               • Git commit –m  “nama project”
               • Git remote add origin https://github.com//
               • Git push –u origin master
-        ![10](https://user-images.githubusercontent.com/62323333/84565445-6b498700-ad93-11ea-8f4b-d44ca2bd4b61.jpg)
-
