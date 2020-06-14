@@ -13,8 +13,8 @@ Langkah langkah nya adalah:
 
 4.      kemudian setelah diisi hasil output biodata.html nya maka akan merujuk pada file biodata.php dan akan menghasilkan 
         output seperti di bawah ini.
-        ![bio2](https://user-images.githubusercontent.com/62323333/84568120-845c3300-ada7-11ea-8817-c19a9bfa5ebf.jpg)
-        
+        ![bio2](https://user-images.githubusercontent.com/62323333/84585918-cedcbe80-ae3e-11ea-9b0c-148de5892a6a.jpg)
+
 5.	Ketikan kode html untuk pembuatan file formmhs.html seperti kode program di bawah ini.
         ![4](https://user-images.githubusercontent.com/62323333/84565345-aa2b0d00-ad92-11ea-861d-a8b89e389e2b.png)
 
